@@ -1,0 +1,26 @@
+Categories - Electronics - Brands - BrandName, Fashion etc
+Search 
+Deals
+Selling Account
+Buying Account
+Price filter
+Discount
+Prime members
+Add to Cart
+Quantity
+Out of stock?
+Go to cart
+Buy Now
+Wishlist
+Language
+Bestsellers
+Addresses
+Payment Options
+Registration/Login with Password...(Currently keeping it simple, no google/facebook/apple login)
+Send OTP
+Fetch Location
+Return and Exchange
+My Orders
+Order History
+Order Tracking
+
